@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Quicksand:wght@400;600;700&display=swap');
+
+body {
+    background-color: #fff7f9;
+    background-image:
+        linear-gradient(90deg, #ffb5d066 50%, transparent 50%),
+        linear-gradient(#ffb5d066 50%, transparent 50%);
+    background-size: 40px 40px;
+    font-family: 'Quicksand', sans-serif;
+    color: #633b48;
+    margin: 40px;
+}
+
+h1 {
+    font-family: 'Cherry Bomb One', cursive;
+    font-size: 85px;
+    font-weight: 400;
+    color: #ffb5d0;
+    -webkit-text-stroke: 2px #d94f79;
+    text-shadow: 3px 4px 0 #ffc2dc;
+    text-align: center;
+    background-color: #fff9ed;
+    padding: 40px;
+    border-radius: 40px;
+    border: 3px dashed #e85b82;
+    box-shadow: 0 8px 20px #efb5cd;
+}
+
+h1::before {
+    content: "🎀 🍓 🎀";
+    display: block;
+    font-size: 40px;
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+}
+
+h1::after {
+    content: "♡ Stay sweet, stay beautiful! ♡";
+    display: block;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 20px;
+    color: #bd5479;
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+    margin-top: 15px;
+}
+
+body>p {
+    background-color: #fff9ed;
+    text-align: center;
+    padding: 15px;
+    border-radius: 30px;
+    color: #bd5479;
+    font-weight: 700;
+}
+
+h2 {
+    font-family: 'Cherry Bomb One', cursive;
+    font-size: 40px;
+    font-weight: 400;
+    color: #d94f79;
+}
+
+p {
+    line-height: 1.8;
+}
+
+div {
+    background-color: #fff9ed;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 30px;
+    border: 2px dashed #e85b82;
+    box-shadow: 0 5px 15px #f5bcd3;
+    transition: transform 0.3s;
+}
+
+div:hover {
+    transform: translateY(-5px);
+}
+
+div::before {
+    content: "🎀";
+    display: block;
+    text-align: center;
+    font-size: 30px;
+}
+
+div::after {
+    content: "♡ 🍓 ♡";
+    display: block;
+    text-align: center;
+    color: #e85b82;
+    font-size: 25px;
+    margin-top: 20px;
+}
